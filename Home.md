@@ -16,6 +16,14 @@ Trading education platform for beginner traders - Learn forex, stocks and crypto
 
 ## Technical Articles
 
+### [Trading for Beginners: A Step-by-Step Starter Guide](https://github.com/niceyayale/tradernewbie-web/wiki/trading-for-beginners-a-step-by-step-starter-guide)
+
+2026-09-26 | 
+
+[Read full article →](https://niceyayale.github.io/tradernewbie-web/blog/trading-for-beginners-a-step-by-step-starter-guide.html)
+
+---
+
 ### [Top 10 Essential Developer Tools Every Programmer Should Know in 2026](https://github.com/niceyayale/tradernewbie-web/wiki/top-10-essential-developer-tools-every-programmer-should-kno)
 
 2026-07-25 | Discover the most powerful developer tools that boost productivity in 2026, from code editors to security scanners and documentation aggregators.
