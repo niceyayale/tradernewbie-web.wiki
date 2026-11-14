@@ -16,9 +16,7 @@ Trading education platform for beginner traders - Learn forex, stocks and crypto
 
 ## Guides & References
 
-- **[TraderNewbie - Trading Education FAQ](FAQ)** — This FAQ covers common questions about trading fundamentals, market analysis, and risk management tools. It pr
-- **[TraderNewbie - Trading Education — Glossary](Glossary)** — This glossary provides clear, plain-English definitions of essential trading concepts for beginners. It serves
-- **[TraderNewbie - Trading Education — Tools & Use Cases](Tools)** — This page lists tools and use cases for beginner traders. It covers [交易新手](/wiki/交易新手) resources and practical
+*Coming soon.*
 
 ## Technical Articles
 
