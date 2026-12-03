@@ -193,7 +193,7 @@ There is no fixed timeline. Some traders are profitable within six months; other
 
 ## About TraderNewbie - Trading Education
 
-Trading education platform for beginner traders - Learn forex, stocks and crypto
+交易新手
 
 ## Links
 

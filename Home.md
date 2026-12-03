@@ -4,7 +4,7 @@
 
 ## About
 
-Trading education platform for beginner traders - Learn forex, stocks and crypto
+交易新手
 
 ## Features
 
